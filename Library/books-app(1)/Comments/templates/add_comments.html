@@ -1,0 +1,89 @@
+
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: 'Arial', sans-serif;
+    }
+    .container {
+        max-width: 700px;
+        background: #ffffff;
+        padding: 30px;
+        margin: 30px auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+        color: #343a40;
+        margin-bottom: 20px;
+        text-align: center;
+        border-bottom: 3px solid #007bff;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+    .form-label {
+        font-weight: bold;
+        color: #495057;
+    }
+    .form-control {
+        border-radius: 6px;
+        border: 1px solid #ced4da;
+    }
+    .form-control:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+    button {
+        border-radius: 6px;
+        padding: 10px 20px;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+    }
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #004085;
+    }
+</style>
+
+
+
+<div class="container">
+    <h2>Add a New Comment</h2>
+    <form action="{{ url_for('Comments.add_Comments') }}" method="POST">
+        <div class="form-group mb-3">
+            <label for="Theme" class="form-label">Theme</label>
+            <input type="text" class="form-control" id="Theme" name="Theme" required>
+        </div>
+        <div class="form-group mb-3">
+            <label for="Relevance" class="form-label">Relevance</label>
+            <input type="text" class="form-control" id="Relevance" name="Relevance" required>
+        </div>
+        <div class="form-group mb-3">
+            <label for="Actionable_suggestion" class="form-label">Actionable Suggestion</label>
+            <input type="text" class="form-control" id="Actionable_suggestion" name="Actionable_suggestion" required>
+        </div>
+        <div class="form-group mb-3">
+            <label for="Comment_date" class="form-label">Comment Date</label>
+            <input type="text" class="form-control" id="Comment_date" name="Comment_date" required>
+        </div>
+        <div class="form-group mb-3">
+            <label for="Reviewer_id" class="form-label">Reviewer ID</label>
+            <input type="text" class="form-control" id="Reviewer_id" name="Reviewer_id" required>
+        </div>
+        <div class="form-group mb-3">
+            <label for="Priority" class="form-label">Priority</label>
+            <input type="text" class="form-control" id="Priority" name="Priority" required>
+        </div>
+        <div class="form-group mb-3">
+            <label for="Comment" class="form-label">Comment</label>
+            <textarea class="form-control" id="Comment" name="Comment" rows="3" required></textarea>
+        </div>
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary">Add Comment</button>
+        </div>
+    </form>
+</div>
+

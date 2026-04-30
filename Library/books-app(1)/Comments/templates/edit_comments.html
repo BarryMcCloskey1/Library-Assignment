@@ -1,0 +1,98 @@
+
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: Arial, sans-serif;
+    }
+    .container {
+        background: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+    }
+    h2 {
+        font-size: 2rem;
+        color: #343a40;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #007bff;
+        display: inline-block;
+    }
+    .form-label {
+        font-weight: bold;
+        color: #495057;
+    }
+    .form-control {
+        border-radius: 6px;
+        border: 1px solid #ced4da;
+    }
+    .form-control:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+    button {
+        border-radius: 6px;
+    }
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+        transition: background-color 0.3s ease;
+    }
+    .btn-primary:hover {
+        background-color: #0056b3;
+    }
+    .btn-secondary {
+        background-color: #6c757d;
+        border-color: #6c757d;
+        transition: background-color 0.3s ease;
+    }
+    .btn-secondary:hover {
+        background-color: #5a6268;
+    }
+</style>
+
+
+
+<div class="container my-5">
+    <h2 class="text-center mb-4">Edit Comment</h2>
+    <form action="{{ url_for('comments.edit_comment', Reviewer_id=Reviewer.id) }}" method="POST">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="Theme" class="form-label">Theme</label>
+                <input type="text" class="form-control" id="theme" name="theme" value="{{ Comments.theme }}" required>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="Relevance" class="form-label">Relevance</label>
+                <input type="text" class="form-control" id="Relevance" name="Relevance" value="{{ Comments.Relevance }}" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="Actionable_suggestion" class="form-label">Actionable Suggestion</label>
+                <input type="text" class="form-control" id="Actionable_suggestion" name="Actionable_suggestion" value="{{ Comments.Actionable_suggestion }}" required>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="Comment_date" class="form-label">Comment Date</label>
+                <input type="text" class="form-control" id="Comment_date" name="Comment_date" value="{{ Comments.Comment_date }}" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label for="Reviewer_id" class="form-label">Reviewer ID</label>
+                <input type="text" class="form-control" id="Reviewer_id" name="Reviewer_id" value="{{ Comments.Reviewer_id }}" required>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label for="Priority" class="form-label">Priority</label>
+                <input type="text" class="form-control" id="Priority" name="Priority" value="{{ Comments.Priority }}" required>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="Comment" class="form-label">Comment</label>
+            <textarea class="form-control" id="Comment" name="Comment" rows="3" required>{{ Comments.Comment }}</textarea>
+        </div>
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary">Update Comment</button>
+            <a href="/comments/" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>
+

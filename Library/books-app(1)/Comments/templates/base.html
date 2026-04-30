@@ -1,0 +1,139 @@
+
+<style>
+    
+    body {
+        background-color: #f4f6f9;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #343a40;
+    }
+
+    
+    .navbar {
+        background-color: #343a40 !important;
+        padding: 15px 0;
+    }
+    .navbar-brand {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #fff !important;
+        letter-spacing: 1px;
+    }
+    .navbar-toggler {
+        border-color: #fff;
+    }
+    .navbar-toggler-icon {
+        background-color: #fff;
+    }
+    .navbar-nav .nav-item {
+        margin-right: 20px;
+    }
+    .navbar-nav .nav-link {
+        font-size: 1.1rem;
+        color: #fff !important;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .navbar-nav .nav-link:hover {
+        color: #007bff !important;
+    }
+    
+    /* Main Content Area */
+    .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+    .my-5 {
+        margin-top: 5rem;
+        margin-bottom: 5rem;
+    }
+    .text-center h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #343a40;
+        margin-bottom: 20px;
+    }
+    .text-center p {
+        font-size: 1.2rem;
+        color: #6c757d;
+    }
+
+    /* Footer Styling */
+    footer {
+        background-color: #343a40;
+        color: #fff;
+        padding: 30px 0;
+        margin-top: 3rem;
+    }
+    footer p {
+        font-size: 1rem;
+        margin: 0;
+    }
+    
+    /* Media Queries for Mobile Responsiveness */
+    @media (max-width: 768px) {
+        .navbar-nav {
+            margin-top: 10px;
+        }
+        .navbar-nav .nav-item {
+            margin-right: 10px;
+        }
+        .text-center h1 {
+            font-size: 2.5rem;
+        }
+    }
+
+    /* Button Styling */
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+        border-radius: 30px;
+        padding: 10px 20px;
+        font-size: 1.2rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+        border-color: #004085;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/">Library</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/comments/add">Add Comments</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/comments/">View Comments</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">   
+    <div class="text-center">
+        <h1 class="display-4">Welcome to My Flask App</h1>
+        <p class="lead">Use the navigation bar to explore features like adding and viewing comments.</p>
+    </div> 
+</div>
+
+<footer class="bg-dark text-light py-4">
+    <div class="container text-center">
+        <p class="mb-0">&copy; {{ year }} My Flask App. All Rights Reserved.</p>
+    </div>
+</footer>
+

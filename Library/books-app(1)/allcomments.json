@@ -1,0 +1,102 @@
+[
+    {
+        "theme": "Intro Material",
+        "comment_type": "Critical",
+        "relevance": "Medium",
+        "actionable_suggestions": "Take time to prepare reader by an intro",
+        "comment_date": "17/10/2023",
+        "lecturer_name_or_reviewer_id": "Alan Webb",
+        "priority": "High",
+        "comment": "There is little or no introductory material and there has been a tendency to dive into the \u2018meat\u2019 of the work without preparing the reader, by leading gradually into the subject-matter."
+    },
+    {
+        "theme": "Intro Material",
+        "comment_type": "Critical",
+        "relevance": "High",
+        "actionable_suggestions": "Dive into relevant background info",
+        "comment_date": "21/10/2023",
+        "lecturer_name_or_reviewer_id": "Barry Green",
+        "priority": "High",
+        "comment": "The scope of the introductory material is inadequate and there is insufficient review of relevant background information which underpins the work being reported; There should be adequate referencing within the introduction to demonstrate relevant wider reading in the relevant areas, cognate with the topic."
+    },
+    {
+        "theme": "Intro Material",
+        "comment_type": "Constructive",
+        "relevance": "Medium",
+        "actionable_suggestions": "Make sure important info has been covered",
+        "comment_date": "26/10/2023",
+        "lecturer_name_or_reviewer_id": "Beth Wall",
+        "priority": "Medium",
+        "comment": "One or more major areas of relevance has been overlooked completely or given only trivial coverage within the introductory material."
+    },
+    {
+        "theme": "Intro Material",
+        "comment_type": "Critical",
+        "relevance": "Medium",
+        "actionable_suggestions": "Ensure relevance in introduction material",
+        "comment_date": "28/10/2023",
+        "lecturer_name_or_reviewer_id": "Luke Dixon",
+        "priority": "High",
+        "comment": "Irrelevant or inappropriate material has been included in the introductory material."
+    },
+    {
+        "theme": "Intro Material",
+        "comment_type": "Constructive",
+        "relevance": "Medium",
+        "actionable_suggestions": "Focus on valuable material such as the focus of the book",
+        "comment_date": "01/11/2023",
+        "lecturer_name_or_reviewer_id": "Calum Hamill",
+        "priority": "High",
+        "comment": "The introductory material includes excessive coverage and/or detail in relation to aspects of background material, thereby taking up valuable reporting space required for later sections of the document (i.e. \u2018too much book\u2019 and not enough evidence of original work)."
+    },
+    {
+        "theme": "Abstracts",
+        "comment_type": "Constructive",
+        "relevance": "High",
+        "actionable_suggestions": "Make sure abstracts are included when required",
+        "comment_date": "13/09/2023",
+        "lecturer_name_or_reviewer_id": "James Brennan",
+        "priority": "Medium",
+        "comment": "No abstract has been included although one was expected/required."
+    },
+    {
+        "theme": "Abstracts",
+        "comment_type": "Critical",
+        "relevance": "High",
+        "actionable_suggestions": "Ensure executive summary is included when expected",
+        "comment_date": "19/09/2023",
+        "lecturer_name_or_reviewer_id": "Bruce Adams",
+        "priority": "High",
+        "comment": "No executive summary has been included although this was an expected/required feature."
+    },
+    {
+        "theme": "Abstracts",
+        "comment_type": "Constructive",
+        "relevance": "Medium",
+        "actionable_suggestions": "Make sure abstract is used in a proper and appropriate length",
+        "comment_date": "22/09/2023",
+        "lecturer_name_or_reviewer_id": "Caitlin Armstrong",
+        "priority": "Medium",
+        "comment": "The abstract is not of an appropriate length; It should typically be 150-250 words and should fit comfortably on a single side of A4."
+    },
+    {
+        "theme": "Abstracts",
+        "comment_type": "Constructive",
+        "relevance": "High",
+        "actionable_suggestions": "Ensure abstract has proper grammar and constructed in proper way",
+        "comment_date": "23/09/2023",
+        "lecturer_name_or_reviewer_id": "Glenn Black",
+        "priority": "High",
+        "comment": "The abstract is not properly constructed; There should be no repetition; The text should flow logically; The abstract should succinctly summarise the entire document including final outcomes and conclusions; Quantitative findings should also be summarised; Abstracts are best written when the other work has been completed; Refereed Journals provide good sources for exemplars."
+    },
+    {
+        "theme": "Abstracts",
+        "comment_type": "Critical",
+        "relevance": "Medium",
+        "actionable_suggestions": "Make sure executive summary is properly structured with proper length and grammar",
+        "comment_date": "29/09/2023",
+        "lecturer_name_or_reviewer_id": "Emma Stone",
+        "priority": "Medium",
+        "comment": "The executive summary is not properly constructed; It should be 3-5 times the length of the abstract and should contain more detail, throughout, while avoiding repetition and peripheral detail; upon reading the abstract and executive summary, the reader should have a good grasp of the underlying topic(s)/themes, what has been achieved, the resulting conclusions, the important outcomes, the principal quantitative outcomes and the relevance of the work in a wider context."
+    }
+]
